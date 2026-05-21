@@ -10,10 +10,10 @@ public class Main {
 
        
         Estudiante[] estudiantes = {
-            new Estudiante("Samuel", "8-123-456", 4.5),
-            new Estudiante("Ana", "8-987-654", 4.8),
-            new Estudiante("Luis", "8-111-222", 3.9),
-            new Estudiante("Maria", "8-333-444", 4.2)
+            new Estudiante("Samuel", "8-123-456", 71.5),
+            new Estudiante("Ana", "8-987-654", 88.8),
+            new Estudiante("Luis", "8-111-222", 32.9),
+            new Estudiante("Maria", "8-333-444", 94.2)
         };
 
         
